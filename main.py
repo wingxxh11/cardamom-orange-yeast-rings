@@ -53,6 +53,9 @@ assert first_diff(SCORES["A"], SCORES["C"]) > 0
 for t in TEXTS.values():
     assert 1 <= len(t) <= 1000 and t.strip()
 
+assert len(A) == 989 and "pale band" in A and "170C (340F)" in A
+assert "no kneading" in A and "coats a spoon" in A
+
 WINNER = A
 
 def main():
